@@ -17,6 +17,21 @@ This repository is the target codebase that Symphony will clone into per-issue w
 - `AGENTS.md` for repository-specific coding rules
 - `docs/LINEAR_TICKET_TEMPLATE.md` for issue writing
 - `docs/SYMPHONY_RUNBOOK.md` for the operator flow
+- `docs/USAGE.md` for daily usage and progress tracking
+
+## Quick start
+
+1. Write the next Linear issue using `docs/LINEAR_TICKET_TEMPLATE.md`.
+2. Keep only that issue in `Todo`.
+3. Start Symphony:
+
+```bash
+cd /Users/jake/symphony
+./start-local.sh
+```
+
+4. Watch progress at `http://127.0.0.1:4041/`.
+5. Review the result before moving the next issue to `Todo`.
 
 ## Next recommended work
 
