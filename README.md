@@ -12,8 +12,14 @@ This repository is the target codebase that Symphony will clone into per-issue w
 2. Start Symphony from the local orchestrator checkout.
 3. Let Symphony clone this repository into an isolated workspace for each issue.
 
-## Next recommended files
+## Repository guides
 
 - `AGENTS.md` for repository-specific coding rules
-- application source files
-- test commands the agent can run
+- `docs/LINEAR_TICKET_TEMPLATE.md` for issue writing
+- `docs/SYMPHONY_RUNBOOK.md` for the operator flow
+
+## Next recommended work
+
+- bootstrap the web app
+- define the canonical TOPIK item schema
+- implement validators before large-scale generation
